@@ -1,8 +1,8 @@
 {
  "site_title": "Sri Lanka Digital Industry News",
- "generated_at": "2026-12-04T02:27:56.353128Z",
- "window_start": "2026-12-03T02:27:56.353128Z",
- "window_end": "2026-12-04T02:27:56.353128Z",
+ "generated_at": "2026-12-04T02:45:33.982297Z",
+ "window_start": "2026-12-03T02:45:33.982297Z",
+ "window_end": "2026-12-04T02:45:33.982297Z",
  "timezone": "Asia/Colombo",
  "categories": [
   "Startups & Ecosystem",
@@ -22,13 +22,13 @@
   "Unrelated"
  ],
  "stats": {
-  "collected": 580,
-  "in_window": 481,
-  "after_dedupe": 405,
-  "published": 51,
-  "out_of_scope": 114,
+  "collected": 591,
+  "in_window": 7,
+  "after_dedupe": 7,
+  "published": 52,
+  "out_of_scope": 117,
   "gemini_model": "gemini-3.5-flash-lite",
-  "gemini_calls": 26,
+  "gemini_calls": 2,
   "gemini_status": "ok"
  },
  "sources": [
@@ -37,21 +37,21 @@
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.4
+   "seconds": 0.5
   },
   {
    "name": "EconomyNext",
    "type": "rss",
    "ok": true,
    "count": 20,
-   "seconds": 1.4
+   "seconds": 1.0
   },
   {
    "name": "Lanka Business Online",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "name": "Ada Derana Biz",
@@ -64,7 +64,7 @@
    "name": "Ada Derana Biz (Google News fallback)",
    "type": "google_news",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "seconds": 0.3
   },
   {
@@ -72,14 +72,14 @@
    "type": "rss",
    "ok": true,
    "count": 22,
-   "seconds": 0.7
+   "seconds": 0.3
   },
   {
    "name": "LMD",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.8
+   "seconds": 2.0
   },
   {
    "name": "Echelon",
@@ -93,21 +93,21 @@
    "type": "google_news",
    "ok": true,
    "count": 0,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Daily Mirror",
    "type": "google_news",
    "ok": true,
    "count": 100,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "The Morning",
    "type": "google_news",
    "ok": true,
-   "count": 79,
-   "seconds": 0.4
+   "count": 78,
+   "seconds": 0.3
   },
   {
    "name": "Newsfirst",
@@ -121,7 +121,7 @@
    "type": "google_news",
    "ok": true,
    "count": 1,
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "name": "Ada Derana",
@@ -135,7 +135,7 @@
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.6
+   "seconds": 5.7
   },
   {
    "name": "Sunday Observer",
@@ -149,49 +149,49 @@
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 0.5
+   "seconds": 0.2
   },
   {
    "name": "Newswire",
    "type": "rss",
    "ok": true,
    "count": 20,
-   "seconds": 0.5
+   "seconds": 0.1
   },
   {
    "name": "The Examiner",
    "type": "rss",
    "ok": true,
    "count": 15,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "ReadMe",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "name": "BBC Technology",
    "type": "rss",
    "ok": true,
    "count": 21,
-   "seconds": 0.4
+   "seconds": 0.1
   },
   {
    "name": "CNN Tech",
    "type": "google_news",
    "ok": true,
-   "count": 90,
+   "count": 89,
    "seconds": 0.4
   },
   {
    "name": "Topic: \"Sri Lanka\" startup OR startups",
    "type": "google_news",
    "ok": true,
-   "count": 1,
-   "seconds": 0.3
+   "count": 2,
+   "seconds": 0.2
   },
   {
    "name": "Topic: \"Sri Lanka\" (accelerator OR incubator OR \"startup competition\" OR hackathon OR \"pitch competition\")",
@@ -205,7 +205,7 @@
    "type": "google_news",
    "ok": true,
    "count": 3,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "name": "Topic: SLASSCOM",
@@ -217,51 +217,51 @@
   {
    "name": "Topic: \"digital economy\" \"Sri Lanka\"",
    "type": "google_news",
-   "ok": true,
-   "count": 12,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22digital+economy%22+%22Sri+Lanka%22+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" (digitalisation OR digitalization OR \"digital transformation\" OR GovTech OR \"digital ID\")",
+   "type": "google_news",
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+(digitalisation+OR+digitalization+OR+%22digital+transformation%22+OR+GovTech+OR+%22digital+ID%22)+when"
+  },
+  {
+   "name": "Topic: \"Sri Lanka\" (fintech OR \"digital payments\" OR \"e-commerce\")",
    "type": "google_news",
    "ok": true,
    "count": 5,
    "seconds": 0.3
   },
   {
-   "name": "Topic: \"Sri Lanka\" (fintech OR \"digital payments\" OR \"e-commerce\")",
-   "type": "google_news",
-   "ok": true,
-   "count": 6,
-   "seconds": 0.3
-  },
-  {
    "name": "Topic: \"Sri Lanka\" (\"IT/BPM\" OR \"IT industry\" OR \"software exports\" OR \"tech company\" OR \"IT sector\")",
    "type": "google_news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "seconds": 0.3
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28%22IT%2FBPM%22+OR+%22IT+industry%22+OR+%22software+exports%22+OR+%22tech+company%22+OR+%22IT+sector"
   },
   {
    "name": "Topic: \"Sri Lanka\" (\"artificial intelligence\" OR AI) (company OR government OR policy OR startup)",
    "type": "google_news",
    "ok": true,
-   "count": 29,
+   "count": 64,
    "seconds": 0.4
   },
   {
    "name": "Topic: \"Sri Lanka\" (SME OR SMEs OR \"small and medium\")",
    "type": "google_news",
    "ok": true,
-   "count": 14,
+   "count": 12,
    "seconds": 0.3
   },
   {
    "name": "Topic: \"Sri Lanka\" (\"venture capital\" OR \"angel investor\" OR \"seed funding\" OR \"raises\")",
    "type": "google_news",
-   "ok": true,
-   "count": 22,
-   "seconds": 0.4
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28%22venture+capital%22+OR+%22angel+investor%22+OR+%22seed+funding%22+OR+%22raises%22%29+when%3A1d&hl"
   },
   {
    "name": "Topic: ICTA OR \"Ministry of Digital Economy\" Sri Lanka",
@@ -274,25 +274,73 @@
    "name": "Topic: \"Central Bank of Sri Lanka\" OR CBSL",
    "type": "google_news",
    "ok": true,
-   "count": 8,
+   "count": 6,
    "seconds": 0.3
   },
   {
    "name": "Topic: \"Sri Lanka\" economy (IMF OR GDP OR exports OR investment OR budget)",
    "type": "google_news",
    "ok": true,
-   "count": 22,
-   "seconds": 0.3
+   "count": 40,
+   "seconds": 0.4
   },
   {
    "name": "Topic: \"Sri Lanka\" (BOI OR EDB OR \"Export Development Board\" OR \"Board of Investment\")",
    "type": "google_news",
    "ok": true,
-   "count": 6,
-   "seconds": 0.3
+   "count": 8,
+   "seconds": 0.2
   }
  ],
  "items": [
+  {
+   "id": "35f0e47554bd",
+   "title": "China’s Jetour T2 launched in India under JSW’s own brand",
+   "url": "https://www.newswire.lk/2026/12/04/chinas-jetour-t2-launched-in-india-under-jsws-own-brand/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial AA",
+   "published": "2026-12-04T02:41:48Z",
+   "time_estimated": false,
+   "category": "Other Sectors",
+   "summary": "Indian conglomerate JSW Group has launched its first own-brand vehicle, the Combat SUV, based on the Jetour T2 developed by Continue Reading The post China’s Jetour T2 launched in India under JSW’s own brand appeared first on Newswire .",
+   "score": 1,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "12b398fee034",
+   "title": "Heavy rain above 100mm expected in several areas today",
+   "url": "https://dailynews.lk/2026/12/04/local/1054971/heavy-rain-above-100mm-expected-in-several-areas-today/",
+   "outlet": "Daily News",
+   "author": "Supuni Kulasinghe",
+   "published": "2026-12-04T02:38:27Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "Heavy rainfall exceeding 100 mm is likely in parts of the Eastern and Uva provinces and several districts today (04), as the Northeast monsoon gradually establishes over the island, the… The post Heavy rain above 100mm expected in several areas today appeared first on DailyNews .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "f05d34c42317",
+   "title": "Shah Rukh Khan Fans Organize Opening Day Celebrations for ‘King’",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREoyQnN0VHk3bVlrdlRQOXRLRjR1RWxjbkNEMnU0bmNHZFQxVWlvTHJId2ZsWkluNnkxVzd2NWxoX2Zjc2Q4a0JVVGpDSWFrY2ZNSzh3ZzVjQ0xxYTBXRjUtNEJiVVQ5LWd0cUFIVHVtQ1lTWjA0Ynk5WVYxbUVtaDhxclB0aFJxcHNIdmFmUEhjUQ?oc=5",
+   "outlet": "Udaipur Kiran",
+   "author": "",
+   "published": "2026-12-04T02:20:19Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "",
+   "score": 0,
+   "in_scope": false,
+   "via": "google_news",
+   "ai_summary": false,
+   "also_in": []
+  },
   {
    "id": "15153cf73dc8",
    "title": "Hackers Exploit Phishing Scheme to Register 400 Unauthorized Devices in 305 Companies",
@@ -358,6 +406,38 @@
    "also_in": []
   },
   {
+   "id": "3e06e366e914",
+   "title": "Google Labs Launches Pillowfort, an AI Game Builder with Ustwo",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFpRSVJraU43UnJBMGkxWHdzNk45Zy1lanMtejZWaG9FcW5OS2l3eXJ2MWpMaG4wVzRZQUJ4ejcxWEs4SktYaDVESV9iTk9ON1VhcGF3emoyRS1aN0VBalBONGVlcWxDc2Q0aGhVZVRGTXJwRi1LX0lGaEwwRENwNWJsd2xTa3pxb3FxLXJCQ18?oc=5",
+   "outlet": "Udaipur Kiran",
+   "author": "",
+   "published": "2026-12-04T02:17:32Z",
+   "time_estimated": false,
+   "category": "Global Tech",
+   "summary": "Google Labs has partnered with Ustwo to launch Pillowfort, an AI game builder.",
+   "score": 6,
+   "in_scope": true,
+   "via": "google_news",
+   "ai_summary": true,
+   "also_in": []
+  },
+  {
+   "id": "c199b4c80b27",
+   "title": "Apple Faces Shortages of iPhone Duo Screen and Repair Parts",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWm5QdWdfT0MzTUZwcmpzTkZnQWhja1czSWJIcE9MWXJOUXAyaHJmbnc0Nkh6Z0RGV3U0QjBIbGdtUHNLQjVCQ05wVS1UNVo0QWd1TmRKajFka1NOcHhFajlEa0NGZ1pOcXFjVHV4Si11NlpMcl93OHZrYUhnZG9MNm9VSkR0a3hZTk9ONUF3?oc=5",
+   "outlet": "Udaipur Kiran",
+   "author": "",
+   "published": "2026-12-04T02:17:01Z",
+   "time_estimated": false,
+   "category": "Global Tech",
+   "summary": "Apple is experiencing shortages regarding iPhone screens and repair components.",
+   "score": 5,
+   "in_scope": true,
+   "via": "google_news",
+   "ai_summary": true,
+   "also_in": []
+  },
+  {
    "id": "f7ff379b8d40",
    "title": "Aussie Parliament hails SL diaspora",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpbWs5alRxV1dGb0tWNFczSkxUWE14dVVCcXVucV8tR3dlS0NFZXBzTTl0QnBDQzlpd3o2ZU95QzRycWtiRnRJVjNxbWRRZkpNT05UOTNubE1ldi1YMGhjZzJsX2Rxdw?oc=5",
@@ -384,6 +464,22 @@
    "category": "Other Sectors",
    "summary": "",
    "score": 1,
+   "in_scope": false,
+   "via": "google_news",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "e94755f8d03b",
+   "title": "Sri Lanka Latest Breaking News and Headlines - Print Edition Children need balanced lives and 8-9 hours of sleep: PM",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOW95bTBZMnNCbzljM2FOQW03NjgyS0Nva1V1ZzJQdl9NdGF1OElpZnhpYng0TmRROEF0ci1fMzdReTlTZzhvU2wxTEhhUW1BNGtUSWdlWnBDUUxCVjBEYW1XZnFuLTBsVUI4QnpYWFI2bE40a3dXdnItdUFqYmJUS0o5OElnVlJzS0lLMDZtR2tuZUxsOWc0V2ZsOWlIc2pkNkg1YmZaLVRjSkhPUWVGM2FB?oc=5",
+   "outlet": "Daily Mirror",
+   "author": "",
+   "published": "2026-12-04T01:52:59Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "",
+   "score": 0,
    "in_scope": false,
    "via": "google_news",
    "ai_summary": false,
@@ -928,6 +1024,22 @@
    "category": "Macro & Economy",
    "summary": "",
    "score": 2,
+   "in_scope": false,
+   "via": "google_news",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "67d7b2ba0628",
+   "title": "IMF outlines three potential benefits of post-EFF program for Sri Lanka",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ0V4UGFnb08tVHV6MkthTE5TNUJYN3BMNlJmRW1JSW5PaGhnd0ZpUG1nbThTQlY4VVg4UGFRX2trbXJyMFRPR213REhmbGVPWlUxRDZwYld1OFh1S1gzNlVWanluQzNSSlFQV3E5Nkx1SEFCS3lRQlBOZlFvTjVLa1NUdEpPUDNLM1BKRW50U1ZXSlVScFh2MTFHQms0TlZhRnRqNElWbm9NZE50YVE0?oc=5",
+   "outlet": "Daily FT",
+   "author": "",
+   "published": "2026-12-04T00:30:18Z",
+   "time_estimated": false,
+   "category": "Macro & Economy",
+   "summary": "",
+   "score": 3,
    "in_scope": false,
    "via": "google_news",
    "ai_summary": false,
@@ -2903,54 +3015,6 @@
    "in_scope": true,
    "via": "google_news",
    "ai_summary": true,
-   "also_in": []
-  },
-  {
-   "id": "01346e166a19",
-   "title": "Top Republican says Jensen Huang ‘was not truthful’ in testimony to Congress",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjRyaEN0UHN6XzI3cURkbm52X1lSb2tXV2I2OXRrRTRvR3ZYVXpkTlRybjF3X1NERWVvZDRfajI4bEc1Z3lub1I3Zk9MM3pZbHRVY25HdjBWQXZBOWF5VmVxM0lpVjRwNF9fUkgwNHJKNVJjanhNZWdJaHNkeDcwZ2t4NkZVby1Ieml1SURTZklkS2t3TkpPQjBrMFJpNU53cFZXaWp2cnFSLTdzdFRubnR6TEdZS1ZZSHJIQy1XOXh0b01KRm5lOXZkNXdVRkk?oc=5",
-   "outlet": "CNN Tech",
-   "author": "",
-   "published": "2026-12-03T02:34:33Z",
-   "time_estimated": false,
-   "category": "Global Tech",
-   "summary": "A top US Republican lawmaker stated that Nvidia CEO Jensen Huang was not truthful during his testimony to Congress.",
-   "score": 6,
-   "in_scope": true,
-   "via": "google_news",
-   "ai_summary": true,
-   "also_in": []
-  },
-  {
-   "id": "967a0328ac31",
-   "title": "Sri Lanka’s CBC Finance to list 14.50-pct debentures",
-   "url": "https://economynext.com/sri-lankas-cbc-finance-to-list-14-50-pct-debentures-291823/",
-   "outlet": "EconomyNext",
-   "author": "Nirmalie Alahakone",
-   "published": "2026-12-03T02:33:26Z",
-   "time_estimated": false,
-   "category": "Macro & Economy",
-   "summary": "The subscription list for the debenture issue will open on December 8.",
-   "score": 3,
-   "in_scope": false,
-   "via": "rss",
-   "ai_summary": false,
-   "also_in": []
-  },
-  {
-   "id": "55dc16ee09fa",
-   "title": "IMF’s latest Sri Lanka review: 8 key areas of concern",
-   "url": "https://www.newswire.lk/2026/12/03/imf-flags-slowing-reforms-outlines-key-priorities-for-sri-lanka/",
-   "outlet": "Newswire",
-   "author": "Newswire Editorial AA",
-   "published": "2026-12-03T02:32:00Z",
-   "time_estimated": false,
-   "category": "Macro & Economy",
-   "summary": "The International Monetary Fund (IMF) has identified several areas requiring further attention in Sri Lanka’s economic recovery, warning that structural Continue Reading The post IMF’s latest Sri Lanka review: 8 key areas of concern appeared first on Newswire .",
-   "score": 3,
-   "in_scope": false,
-   "via": "rss",
-   "ai_summary": false,
    "also_in": []
   }
  ]

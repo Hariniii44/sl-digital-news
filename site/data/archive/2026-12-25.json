@@ -1,8 +1,8 @@
 {
  "site_title": "Sri Lanka Digital Industry News",
- "generated_at": "2026-12-25T02:45:34.576179Z",
+ "generated_at": "2026-12-25T07:58:54.751199Z",
  "window_start": "2026-12-24T07:47:19.159188Z",
- "window_end": "2026-12-25T02:45:34.576179Z",
+ "window_end": "2026-12-25T07:58:54.751199Z",
  "timezone": "Asia/Colombo",
  "categories": [
   "Startups & Ecosystem",
@@ -22,13 +22,13 @@
   "Unrelated"
  ],
  "stats": {
-  "collected": 520,
-  "in_window": 314,
-  "after_dedupe": 265,
-  "published": 36,
-  "out_of_scope": 102,
+  "collected": 165,
+  "in_window": 32,
+  "after_dedupe": 22,
+  "published": 37,
+  "out_of_scope": 123,
   "gemini_model": "gemini-3.5-flash-lite",
-  "gemini_calls": 13,
+  "gemini_calls": 2,
   "gemini_status": "ok"
  },
  "sources": [
@@ -37,49 +37,56 @@
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.0
+   "seconds": 0.3
   },
   {
    "name": "EconomyNext",
    "type": "rss",
-   "ok": true,
-   "count": 20,
-   "seconds": 1.2
+   "ok": false,
+   "count": 0,
+   "error": "not a valid feed (SAXParseException)"
+  },
+  {
+   "name": "EconomyNext (Google News fallback)",
+   "type": "google_news",
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aeconomynext.com+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Lanka Business Online",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.6
+   "seconds": 1.4
   },
   {
    "name": "Ada Derana Biz",
    "type": "rss",
    "ok": false,
    "count": 0,
-   "error": "403 Client Error: Forbidden for url: https://bizenglish.adaderana.lk/feed/"
+   "error": "404 Client Error: Not Found for url: https://bizenglish.adaderana.lk/feed"
   },
   {
    "name": "Ada Derana Biz (Google News fallback)",
    "type": "google_news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "seconds": 0.2
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abizenglish.adaderana.lk+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Sunday Times – Business Times",
    "type": "rss",
    "ok": true,
    "count": 24,
-   "seconds": 0.7
+   "seconds": 0.3
   },
   {
    "name": "LMD",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 3.0
+   "seconds": 1.9
   },
   {
    "name": "Echelon",
@@ -91,51 +98,51 @@
   {
    "name": "Echelon (Google News fallback)",
    "type": "google_news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "seconds": 0.2
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aechelon.lk+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Daily Mirror",
    "type": "google_news",
-   "ok": true,
-   "count": 81,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Adailymirror.lk+%28business+OR+economy+OR+digital+OR+startup+OR+tech+OR+SME%29+when%3A1d&hl=en-LK&gl=LK&ceid=L"
   },
   {
    "name": "The Morning",
    "type": "google_news",
-   "ok": true,
-   "count": 17,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athemorning.lk+%28business+OR+economy+OR+digital+OR+startup+OR+tech+OR+SME%29+when%3A1d&hl=en-LK&gl=LK&ceid=LK"
   },
   {
    "name": "Newsfirst",
    "type": "google_news",
-   "ok": true,
-   "count": 20,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Anewsfirst.lk+%28business+OR+economy+OR+digital+OR+startup+OR+tech%29+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Ceylon Today",
    "type": "google_news",
-   "ok": true,
-   "count": 6,
-   "seconds": 0.2
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aceylontoday.lk+%28business+OR+economy+OR+digital+OR+startup+OR+tech%29+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Ada Derana",
    "type": "rss",
-   "ok": false,
-   "count": 0,
-   "error": "403 Client Error: Forbidden for url: https://www.adaderana.lk/rss.php"
+   "ok": true,
+   "count": 25,
+   "seconds": 0.0
   },
   {
    "name": "Daily News",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 1.4
+   "seconds": 0.9
   },
   {
    "name": "Sunday Observer",
@@ -149,150 +156,502 @@
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 0.6
+   "seconds": 0.3
   },
   {
    "name": "Newswire",
    "type": "rss",
    "ok": true,
    "count": 20,
-   "seconds": 0.1
+   "seconds": 0.7
   },
   {
    "name": "The Examiner",
    "type": "rss",
    "ok": true,
    "count": 15,
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "name": "ReadMe",
    "type": "rss",
    "ok": true,
    "count": 10,
-   "seconds": 0.6
+   "seconds": 0.3
   },
   {
    "name": "BBC Technology",
    "type": "rss",
    "ok": true,
    "count": 21,
-   "seconds": 0.4
+   "seconds": 0.0
   },
   {
    "name": "CNN Tech",
    "type": "google_news",
-   "ok": true,
-   "count": 58,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acnn.com+%28technology+OR+AI+OR+cybersecurity+OR+semiconductor+OR+%22tech+industry%22%29+when%3A1d&hl=en-LK&gl"
   },
   {
    "name": "Topic: \"Sri Lanka\" startup OR startups",
    "type": "google_news",
-   "ok": true,
-   "count": 2,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+startup+OR+startups+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" (accelerator OR incubator OR \"startup competition\" OR hackathon OR \"pitch competition\")",
    "type": "google_news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "seconds": 0.2
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28accelerator+OR+incubator+OR+%22startup+competition%22+OR+hackathon+OR+%22pitch+competition%22%29+"
   },
   {
    "name": "Topic: \"Startup Nation\" OR Xcellerator OR \"First Capital\" startup",
    "type": "google_news",
-   "ok": true,
-   "count": 1,
-   "seconds": 0.2
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Startup+Nation%22+OR+Xcellerator+OR+%22First+Capital%22+startup+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: SLASSCOM",
    "type": "google_news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "seconds": 0.3
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=SLASSCOM+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"digital economy\" \"Sri Lanka\"",
    "type": "google_news",
-   "ok": true,
-   "count": 12,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22digital+economy%22+%22Sri+Lanka%22+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" (digitalisation OR digitalization OR \"digital transformation\" OR GovTech OR \"digital ID\")",
    "type": "google_news",
    "ok": false,
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+(digitalisation+OR+digitalization+OR+%22digital+transformation%22+OR+GovTech+OR+%22digital+ID%22)+when"
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28digitalisation+OR+digitalization+OR+%22digital+transformation%22+OR+GovTech+OR+%22digital+ID%22%2"
   },
   {
    "name": "Topic: \"Sri Lanka\" (fintech OR \"digital payments\" OR \"e-commerce\")",
    "type": "google_news",
-   "ok": true,
-   "count": 9,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28fintech+OR+%22digital+payments%22+OR+%22e-commerce%22%29+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" (\"IT/BPM\" OR \"IT industry\" OR \"software exports\" OR \"tech company\" OR \"IT sector\")",
    "type": "google_news",
-   "ok": true,
-   "count": 1,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28%22IT%2FBPM%22+OR+%22IT+industry%22+OR+%22software+exports%22+OR+%22tech+company%22+OR+%22IT+sect"
   },
   {
    "name": "Topic: \"Sri Lanka\" (\"artificial intelligence\" OR AI) (company OR government OR policy OR startup)",
    "type": "google_news",
-   "ok": true,
-   "count": 65,
-   "seconds": 0.5
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28%22artificial+intelligence%22+OR+AI%29+%28company+OR+government+OR+policy+OR+startup%29+when%3A1d"
   },
   {
    "name": "Topic: \"Sri Lanka\" (SME OR SMEs OR \"small and medium\")",
    "type": "google_news",
-   "ok": true,
-   "count": 8,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28SME+OR+SMEs+OR+%22small+and+medium%22%29+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" (\"venture capital\" OR \"angel investor\" OR \"seed funding\" OR \"raises\")",
    "type": "google_news",
-   "ok": true,
-   "count": 22,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28%22venture+capital%22+OR+%22angel+investor%22+OR+%22seed+funding%22+OR+%22raises%22%29+when%3A1d&hl"
   },
   {
    "name": "Topic: ICTA OR \"Ministry of Digital Economy\" Sri Lanka",
    "type": "google_news",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "seconds": 0.3
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=ICTA+OR+%22Ministry+of+Digital+Economy%22+Sri+Lanka+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Central Bank of Sri Lanka\" OR CBSL",
    "type": "google_news",
-   "ok": true,
-   "count": 5,
-   "seconds": 0.3
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Central+Bank+of+Sri+Lanka%22+OR+CBSL+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" economy (IMF OR GDP OR exports OR investment OR budget)",
    "type": "google_news",
-   "ok": true,
-   "count": 53,
-   "seconds": 0.4
+   "ok": false,
+   "count": 0,
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+economy+%28IMF+OR+GDP+OR+exports+OR+investment+OR+budget%29+when%3A1d&hl=en-LK&gl=LK&ceid=LK:en"
   },
   {
    "name": "Topic: \"Sri Lanka\" (BOI OR EDB OR \"Export Development Board\" OR \"Board of Investment\")",
    "type": "google_news",
    "ok": false,
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28BOI+OR+EDB+OR+%22Export+Development+Board%22+OR+%22Board+of+Investment%22%29+when%3A1d&hl=en-LK&gl="
+   "error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Sri+Lanka%22+%28BOI+OR+EDB+OR+%22Export+Development+Board%22+OR+%22Board+of+Investment%22%29+when%3A1d&hl=en-LK&g"
   }
  ],
  "items": [
+  {
+   "id": "71ccbea7d467",
+   "title": "WHO reviews China’s first MERS cases since 2015",
+   "url": "https://www.newswire.lk/2026/12/25/who-reviews-chinas-first-mers-cases-since-2015/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T07:48:37Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "China has shared laboratory findings from investigations into three human cases of Middle East respiratory syndrome (MERS), the World Health Continue Reading The post WHO reviews China’s first MERS cases since 2015 appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "3ae0f662106c",
+   "title": "SLPP calls for former Bangladesh PM Sheikh Hasina’s safe return and fair trial",
+   "url": "https://www.newswire.lk/2026/12/25/slpp-calls-for-former-bangladesh-pm-sheikh-hasinas-safe-return-and-fair-trial/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T07:21:10Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial The Sri Lanka Podujana Peramuna (SLPP) has urged Bangladesh to ensure the personal safety, dignity and fundamental Continue Reading The post SLPP calls for former Bangladesh PM Sheikh Hasina’s safe return and fair trial appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "d2fd982883be",
+   "title": "IRD surpasses 2026 revenue target, collects Rs. 2,645.5 billion",
+   "url": "https://www.newswire.lk/2026/12/25/ird-surpasses-2026-revenue-target-collects-rs-2645-5-billion/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T07:01:10Z",
+   "time_estimated": false,
+   "category": "Macro & Economy",
+   "summary": "By Newswire Editorial The Inland Revenue Department (IRD) has surpassed both its initial and revised revenue targets for 2026, collecting Continue Reading The post IRD surpasses 2026 revenue target, collects Rs. 2,645.5 billion appeared first on Newswire .",
+   "score": 3,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "cd62b29d4562",
+   "title": "Head-on collision on Colombo–Kandy Road caught on camera (CCTV)",
+   "url": "https://www.newswire.lk/2026/12/25/head-on-collision-on-colombo-kandy-road-caught-on-camera-cctv/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T06:43:54Z",
+   "time_estimated": false,
+   "category": "Fact-checks, Incidents & Opinion",
+   "summary": "By Newswire Editorial CCTV footage has emerged of a head-on collision involving two heavy vehicles in the Aluthgama–Bogamuwa area near Continue Reading The post Head-on collision on Colombo–Kandy Road caught on camera (CCTV) appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "0e21215e3cfe",
+   "title": "22 years since the tsunami: Sri Lanka to remember disaster victims tomorrow",
+   "url": "https://www.newswire.lk/2026/12/25/22-years-since-the-tsunami-sri-lanka-to-remember-disaster-victims-tomorrow/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T06:24:15Z",
+   "time_estimated": false,
+   "category": "Fact-checks, Incidents & Opinion",
+   "summary": "By Newswire Editorial Sri Lanka will commemorate National Safety Day tomorrow (26), marking the 22nd anniversary of the devastating 2004 Continue Reading The post 22 years since the tsunami: Sri Lanka to remember disaster victims tomorrow appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "b5bb5ddc2406",
+   "title": "Dilith Jayaweera emphasises unity, peace and vision of a ‘Happy Nation’ in Christmas message",
+   "url": "https://adaderana.lk/news/253883",
+   "outlet": "Ada Derana",
+   "author": "",
+   "published": "2026-12-25T06:09:01Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "Dilith Jayaweera emphasises unity, peace and vision of a ‘Happy Nation’ in Christmas message",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "0c6c5e3c21c3",
+   "title": "Police tighten security at churches islandwide for Christmas",
+   "url": "https://www.newswire.lk/2026/12/25/police-tighten-security-at-churches-islandwide-for-christmas/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T06:05:16Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial Sri Lanka Police have implemented a special security programme to ensure the safety of churches across the Continue Reading The post Police tighten security at churches islandwide for Christmas appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "c404c019ebdf",
+   "title": "SLBFE employees receive highest-ever annual bonus",
+   "url": "https://www.newswire.lk/2026/12/25/slbfe-employees-receive-highest-ever-annual-bonus/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T05:37:39Z",
+   "time_estimated": false,
+   "category": "Corporate News",
+   "summary": "By Newswire Editorial Employees of the Sri Lanka Bureau of Foreign Employment (SLBFE) have been granted the highest annual bonus Continue Reading The post SLBFE employees receive highest-ever annual bonus appeared first on Newswire .",
+   "score": 2,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "46963c08ccfc",
+   "title": "Low clay content behind Sri Lanka’s slow pitches: SLC seeks University of Ruhuna’s help",
+   "url": "https://www.newswire.lk/2026/12/25/low-clay-content-behind-sri-lankas-slow-pitches-slc-seeks-university-of-ruhunas-help/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial AA",
+   "published": "2026-12-25T05:35:44Z",
+   "time_estimated": false,
+   "category": "Other Sectors",
+   "summary": "Sri Lanka Cricket (SLC) is looking to partner with the University of Ruhuna to improve the quality of cricket pitches Continue Reading The post Low clay content behind Sri Lanka’s slow pitches: SLC seeks University of Ruhuna’s help appeared first on Newswire .",
+   "score": 1,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "675fe5d48d48",
+   "title": "Stranded Sri Lankan workers in Mauritius brought back home following Govt. intervention",
+   "url": "https://www.newswire.lk/2026/12/25/stranded-sri-lankan-workers-in-mauritius-brought-back-home-following-govt-intervention/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T05:24:37Z",
+   "time_estimated": false,
+   "category": "Other Sectors",
+   "summary": "By Newswire Editorial A group of Sri Lankans who travelled to Mauritius for employment in the fisheries sector and faced Continue Reading The post Stranded Sri Lankan workers in Mauritius brought back home following Govt. intervention appeared first on Newswire .",
+   "score": 1,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "d4f04d0da3e9",
+   "title": "Arisimale land dispute: Fence removed following court intervention",
+   "url": "https://www.newswire.lk/2026/12/25/arisimale-land-dispute-fence-removed-following-court-intervention/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial AA",
+   "published": "2026-12-25T05:09:05Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial Sri Lanka Police have removed an unauthorized barbed-wire fence erected on a disputed plot of land in Continue Reading The post Arisimale land dispute: Fence removed following court intervention appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "cc0300656046",
+   "title": "Father killed, daughter injured after tipper truck hits bicycle",
+   "url": "https://www.newswire.lk/2026/12/25/father-killed-daughter-injured-after-tipper-truck-hits-bicycle/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T04:43:40Z",
+   "time_estimated": false,
+   "category": "Fact-checks, Incidents & Opinion",
+   "summary": "By Newswire Editorial A 55-year-old father was killed and his daughter injured after a tipper truck collided with their bicycle Continue Reading The post Father killed, daughter injured after tipper truck hits bicycle appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "3a0bc8e80400",
+   "title": "Man arrested with 4,000 illegally imported cigarettes",
+   "url": "https://www.newswire.lk/2026/12/25/man-arrested-with-4000-illegally-imported-cigarettes/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T04:24:16Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial A 51-year-old man has been arrested in Mount Lavinia with 4,000 cigarettes imported into Sri Lanka without Continue Reading The post Man arrested with 4,000 illegally imported cigarettes appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "ac9a72580028",
+   "title": "Sajith calls for governance based on trust, not fear in Christmas message",
+   "url": "https://www.newswire.lk/2026/12/25/sajith-calls-for-governance-based-on-trust-not-fear-in-christmas-message/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T04:14:21Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial Opposition Leader Sajith Premadasa has called for governance based on trust, cooperation and human dignity rather than Continue Reading The post Sajith calls for governance based on trust, not fear in Christmas message appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "daee63933d8b",
+   "title": "Economist warns 2.6% growth insufficient to overcome Sri Lanka debt crisis",
+   "url": "https://www.newswire.lk/2026/12/25/economist-warns-2-6-growth-insufficient-to-overcome-sri-lanka-debt-crisis/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial AA",
+   "published": "2026-12-25T04:13:45Z",
+   "time_estimated": false,
+   "category": "Macro & Economy",
+   "summary": "Sri Lanka must achieve annual economic growth of at least 6% to 7% to emerge from its ongoing debt crisis, Continue Reading The post Economist warns 2.6% growth insufficient to overcome Sri Lanka debt crisis appeared first on Newswire .",
+   "score": 3,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "70ae35f8a248",
+   "title": "Four arrested over suspected elephant pearls in separate raids",
+   "url": "https://www.newswire.lk/2026/12/25/four-arrested-over-suspected-elephant-pearls-in-separate-raids/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T04:04:17Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial Four suspects have been arrested in two separate police operations involving suspected elephant pearls, locally known as Continue Reading The post Four arrested over suspected elephant pearls in separate raids appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "ed8f3de387c0",
+   "title": "Traffic cleared on Colombo–Kandy Road following head-on collision",
+   "url": "https://www.newswire.lk/2026/12/25/traffic-cleared-on-colombo-kandy-road-following-head-on-collision/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T03:56:11Z",
+   "time_estimated": false,
+   "category": "Fact-checks, Incidents & Opinion",
+   "summary": "By Newswire Editorial Traffic along the Colombo–Kandy Road in the Bogamuwa area of Yakkala has returned to normal following an Continue Reading The post Traffic cleared on Colombo–Kandy Road following head-on collision appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "39a9c066c0bd",
+   "title": "Man arrested with 100 bottles of illicit liquor in Mount Lavinia",
+   "url": "https://www.newswire.lk/2026/12/25/man-arrested-with-100-bottles-of-illicit-liquor-in-mount-lavinia/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T03:45:33Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial A 54-year-old man has been arrested with 75 litres of illicit liquor, equivalent to 100 bottles, during Continue Reading The post Man arrested with 100 bottles of illicit liquor in Mount Lavinia appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "2d0edb5bb1d3",
+   "title": "President calls for unity to rebuild lives and revitalize economy in Christmas message",
+   "url": "https://www.newswire.lk/2026/12/25/president-calls-for-unity-to-rebuild-lives-and-revitalize-economy-in-christmas-message/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T03:39:50Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial President Anura Kumara Dissanayake has called on Sri Lankans to unite in rebuilding shattered lives, restoring faded Continue Reading The post President calls for unity to rebuild lives and revitalize economy in Christmas message appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "3c139636abe0",
+   "title": "Global central banks warn of digital payment disruptions amid growing cyber threats",
+   "url": "https://www.newswire.lk/2026/12/25/global-central-banks-warn-of-digital-payment-disruptions-amid-growing-cyber-threats/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial AA",
+   "published": "2026-12-25T03:33:01Z",
+   "time_estimated": false,
+   "category": "Global Tech",
+   "summary": "Global central banks and authorities in Europe, Canada, and New Zealand are warning households to keep emergency cash due to a rising tide of sophisticated cyberattacks targeting financial institutions and digital payment systems worldwide.",
+   "score": 7,
+   "in_scope": true,
+   "via": "rss",
+   "ai_summary": true,
+   "also_in": []
+  },
+  {
+   "id": "41d292dfd95f",
+   "title": "Four arrested with cocaine, ICE and heroin in separate drug raids",
+   "url": "https://www.newswire.lk/2026/12/25/four-arrested-with-cocaine-ice-and-heroin-in-separate-drug-raids/",
+   "outlet": "Newswire",
+   "author": "Newswire Editorial VV",
+   "published": "2026-12-25T03:31:23Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "By Newswire Editorial Four suspects have been arrested with cocaine, ICE narcotics and heroin during separate operations conducted in Kotahena, Continue Reading The post Four arrested with cocaine, ICE and heroin in separate drug raids appeared first on Newswire .",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
+  {
+   "id": "5ae0b15a98b8",
+   "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+   "url": "http://island.lk/bomb-kills-at-least-27-people-at-funeral-ceremony-in-northwestern-pakistan/",
+   "outlet": "The Island",
+   "author": "Priyan",
+   "published": "2026-12-25T03:09:12Z",
+   "time_estimated": false,
+   "category": "Unrelated",
+   "summary": "A suicide attack has killed at least 27 people and wounded dozens during funeral prayers in northwestern Pakistan. The attack took place on Thursday in the village of Qambar Khel in the Bara subdivision of Khyber district in the country’s Khyber Pakhtunkhwa province, which borders Afghanistan. Samar Bilour, a…",
+   "score": 0,
+   "in_scope": false,
+   "via": "rss",
+   "ai_summary": false,
+   "also_in": []
+  },
   {
    "id": "4c439c35ff9c",
    "title": "Jesus Christ’s Teachings Inspire Compassion and Hope, Says PM",
